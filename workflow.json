@@ -1,0 +1,82 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Threat Scan Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "patent_monitoring_manager",
+      "type": "Agent",
+      "label": "Patent Monitoring Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "patent_scanner_agent",
+      "type": "Agent",
+      "label": "Patent Scanner Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "semantic_analysis_agent",
+      "type": "Agent",
+      "label": "Semantic Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "prior_art_research_agent",
+      "type": "Agent",
+      "label": "Prior Art Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "document_generator_agent",
+      "type": "Agent",
+      "label": "Document Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "notification_agent",
+      "type": "Agent",
+      "label": "Notification Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Threat Assessment Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "patent_monitoring_manager"
+    },
+    {
+      "source": "patent_monitoring_manager",
+      "target": "patent_scanner_agent"
+    },
+    {
+      "source": "patent_monitoring_manager",
+      "target": "semantic_analysis_agent"
+    },
+    {
+      "source": "patent_monitoring_manager",
+      "target": "prior_art_research_agent"
+    },
+    {
+      "source": "patent_monitoring_manager",
+      "target": "document_generator_agent"
+    },
+    {
+      "source": "patent_monitoring_manager",
+      "target": "notification_agent"
+    },
+    {
+      "source": "notification_agent",
+      "target": "output_node"
+    }
+  ]
+}
